@@ -1,0 +1,7 @@
+# Virtual environment folders
+venv/
+env/
+
+# dotenv related
+dotenv/
+.env
